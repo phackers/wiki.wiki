@@ -376,6 +376,6 @@ My favorite is probably Blind Pig in Makati because it's almost completely dark 
 
 Elon Musk, Mark Zuckerberg, Sundar Pichai, Richard Branson, Jeff Bezos.
 
-Luis Buenaventura: Just kidding. I've never met any of those guys.
+Just kidding. I've never met any of those guys.
 
-Luis Buenaventura: I've met Jason Torres a few times though.
+I've met Jason Torres a few times though.
