@@ -1,3 +1,6 @@
+@luis AMA on August 14, 2015.
+
+----
 
 **Q (Buddy) : @luis how many times have you travelled na this year?**
 
