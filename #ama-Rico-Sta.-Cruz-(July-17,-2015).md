@@ -24,13 +24,7 @@ circa 2000
 
 **Q (James Floor().enti(false)) : Who were your initial inspirations when you were starting out early in your career**
 
-james lol
-
----
-
-**Q (Rico S. Cruise! maybe 2002 ish) : shauninman.com**
-
-php developer/designer, had a similar design style to what i was doing then too  
+maybe 2002 ish: shauninman.com - php developer/designer, had a similar design style to what i was doing then too  
 sino pa ba. cemgul.com but his site is closed now. 3d artist
 
 ---
