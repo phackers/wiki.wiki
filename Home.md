@@ -1,4 +1,4 @@
-## Welcome to #phackers!
+## Philippine Tech Hackers - Slack Wiki
 
 
 ***
