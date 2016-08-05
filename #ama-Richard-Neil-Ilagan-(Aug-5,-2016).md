@@ -1,7 +1,6 @@
 ## What are you working on
 
-> Miguel Paraz (@mparaz):  
-> what are you working on now, on the job and personal projects?
+> Miguel Paraz: what are you working on now, on the job and personal projects?
 
 For work, I'm on top of this app called LawAdvisor. It's a middleman broker service for providing legal services, largely based in Australia. Pretty good stuff. Without going into too much detail, it recently also broke into some exciting opportunities, so that's cool as well. :slightly_smiling_face:
 
@@ -11,7 +10,7 @@ For personal stuff, I've honestly been having a bit of difficulty finding time t
 
 ## Angular.js
 
-> Miguel Paraz (@mparaz): what's your advice on #angularjs ? How did you become an expert?
+> Miguel Paraz: what's your advice on #angularjs ? How did you become an expert?
 
 I really wouldn't call myself an expert on it --- it's a pretty wide library, and the stuff I know deeply are kinda specialized :stuck_out_tongue:
 
@@ -23,11 +22,8 @@ As for advice, what I see happening most often is stuff being overly complex for
 
 ## Pro-gaming
 
-> Ace Subibo (@acesubibo):  
->
-> > 4500+ hours in Dota 2
->
-> have you considered going pro-gaming? Or are you already in a pro-gaming team?
+> Ace Subibo:
+> "4500+ hours in Dota 2" — have you considered going pro-gaming? Or are you already in a pro-gaming team?
 
 Nah, actually ​_playing_​ in pro-gaming doesn't sound fun to me. :stuck_out_tongue: Just thinking about the commitment it'd take to go pro (and maintain it), I realize that I'd rather be spending the time doing stuff I want more. I'm fairly competitive in Dota, pero mostly I play for fun. :smile:
 
@@ -35,11 +31,8 @@ Nah, actually ​_playing_​ in pro-gaming doesn't sound fun to me. :stuck_out_
 
 ## Birds
 
-> Brian Baquiran (@brianbaquiran):  
+> Brian Baquira:
 > in what way have birds negatively impacted your life?
-
-> Charo Nuguid (@headgeekette):  
-> What is it with you and birds?! (edited)
 
 Well...
 
@@ -57,7 +50,7 @@ Well...
 
 ## Piolo
 
-> carl q tablante (@carlqt):  
+> carl q tablante:
 > May I call you `Papa P`?
 
 Would you want to? :wink:
@@ -66,7 +59,7 @@ Would you want to? :wink:
 
 ## Piolo again
 
-> Maru (@sheepd):  
+> Maru:
 > if given the chance, will you create a slack feature such that typing @piolo will send an alert to you? It can be an alias feature!
 
 I actually think that said feature is already there somehow --- or otherwise provided by bot. :stuck_out_tongue:
@@ -75,7 +68,7 @@ I actually think that said feature is already there somehow --- or otherwise pro
 
 ## Corporate vs. Startup
 
-> Charo Nuguid (@headgeekette):  
+> Charo Nuguid:
 > How does it feel having to move from a big corporation like HPE to a startup like MG?
 
 It's definitely interesting --- a very pronounced difference in both pace and mindset. Being in a corporate setting, you just can't get around the inherent red tape associated with a lot of things. Something like HPE has a very, very large exposure area after all, so it's understandable how a lot of seemingly tedious stuff is set up to protect the identity. I'm not saying it's bad.
@@ -90,7 +83,7 @@ It gets tedious. Pero you really don't notice it after a while. Siguro the bigge
 
 ## DotA MMR
 
-> Jomel Imperio (@jimperio):  
+> Jomel Imperio:
 > What's your Dota 2 MMR, and what's your favorite/best position to play?
 
 I am at god-tier 3.3k MMR right now, with my party MMR floating somewhere around 3k right now. Best Wyvern Barangay Gulod Malaya, yo.
@@ -103,7 +96,7 @@ I like playing support. I like to say that I have zero carry sense haha. Siguro 
 
 ## Talking to past self
 
-> Maru:  
+> Maru:
 > if you can talk to yourself a decade ago, what will you tell him?
 
 Whenever I think of regrets, the first thing that comes to mind is not shifting courses back in college when I had the chance. So if ever I got the chance to coax my past self into doing something else, it'd probably be about that. :stuck_out_tongue:
@@ -116,7 +109,7 @@ Kung ganun hmmm. Probably something like, "start gymming now" haha.
 
 ## Floppies
 
-> Nico Bantatua:  
+> Nico Bantatua:
 > Where are the Civ 1, SBD Dauntless & PT-109 floppy disks?
 
 Hahaha, they're probably somewhere in the basement, in one of the boxes :stuck_out_tongue:
@@ -125,7 +118,7 @@ Hahaha, they're probably somewhere in the basement, in one of the boxes :stuck_o
 
 ## Actor for your biopic
 
-> Michael Angelo Calimlim:  
+> Michael Angelo Calimlim:
 >kung isasa-pelikula buhay mo, sinong artista ang gusto mong gumanap na bilang ikaw? at sino gusto mo maging leading lady mo? :smile:
 
 Jericho Rosales na, para as true to life as possible. :troll: 
@@ -138,7 +131,7 @@ Leading lady, Olivia Wilde top of head.
 
 ## DotA2 fails
 
-> Maru:  
+> Maru:
 > what is the worst dota 2 fail story you have experienced?
 
 Well, there was this one time we were 5-man pushing mid into a clash, and right before crossing the river as clock, I shot a hook, missed, but overestimated into activating cogs pa rin. Ended up somehow catching ​*all*​ of my teammates in the cage, right ​*on the river*​, with the enemy 5-man up on river high ground radiant.
@@ -151,7 +144,7 @@ Even sadder is that the enemy enigma wasn't trigger happy with the BH, and waite
 
 ## Tech stack
 
-> Jon Limjap:  
+> Jon Limjap:
 > What’s your technology stack? Which parts of it do you like best?
 
 In recent times, I'd say my stack largely centers around .NET, Azure, and Node / ES. I'm (hastily) trying to pick up RoR (for work reasons), and Elixir (for both work and interest).
@@ -170,9 +163,7 @@ Elixir, I've just recently jumped onboard of, and I'm finding it amazing. It's m
 
 ## Daily routine
 
-> Eumir Gas Parts:  
-> daily routine?  
-> kung isa kang bulaklak, anong klaseng bulaklak ka at bakit?
+> Eumir Gas Parts: daily routine?
 
 My daily routine is pretty simple --- I wake up around 8/9-ish (I'm working on it @jason!), take a bath, step on the weighing scale and log, (cook if needed) eat brekky + check stocks, go to work.
 
