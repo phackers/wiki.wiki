@@ -136,6 +136,7 @@ A: Haha! Sigelei 30W with a Russian 91% RBA. Currently vaping Monster Melon from
 > @richardneililagan: video gaaaaaaaames. can you sell me into one of the games you like playing now?
 
 I'm playing Cities:Skylines right now. I don't know why since I've never played city simulators before, but I got so addicted to this game. I love building cities, haha!
+
 ---
 
 ## Mac Pro
@@ -201,221 +202,73 @@ A: From a hireability point of view, I think Filipino's can definitely keep up h
 
 ---
 
----
+## Play
+
+
+> @radeinla: so how is play? do you work on stuff using Play?  cool that python is abundant internally
+
+A: I've had very little experience with Play!, but I think it's a pretty good framework. A lot of people like seem to like it.
 
 ---
 
-[12:52 PM] nikkobautista:
-```@radeinla: so how is play? do you work on stuff using Play?  cool that python is abundant internally
-A: I've had very little experience with Play!, but I think it's a pretty good framework. A lot of people like seem to like it.```
+## Ingestion engine team
 
-[12:57 PM] Reginald Eli Deinla: were you the lead or one of the devs of the ingestion engine? after acquisition, are you still the lead or did you take up a higher technical position after acquisition? how was your transition as a lead/dev pre-acquisition and post-acquisition?
+> @radeinla:  were you the lead or one of the devs of the ingestion engine? after acquisition, are you still the lead or did you take up a higher technical position after acquisition? how was your transition as a lead/dev pre-acquisition and post-acquisition?
 
-[1:01 PM] Miguel Paraz: @radeinla: please tag Nikko with @
+A: I was one of the engineers working on the ingestion stuff (I was leading efforts on another project at the time) and lead the post-acquisition integration with Linkedin. Currently, not leading anything anymore, since we hired a lot of new engineers. We hired an Engineering Manager to take over the team.
 
-[1:05 PM] Alexis Lagante: joined #ama
+---
 
-[1:11 PM] nikkobautista:
-```@radeinla:  were you the lead or one of the devs of the ingestion engine? after acquisition, are you still the lead or did you take up a higher technical position after acquisition? how was your transition as a lead/dev pre-acquisition and post-acquisition?
-A: I was one of the engineers working on the ingestion stuff (I was leading efforts on another project at the time) and lead the post-acquisition integration with Linkedin. Currently, not leading anything anymore, since we hired a lot of new engineers. We hired an Engineering Manager to take over the team.```
+## Visiting SF
 
-[1:16 PM] Reginald Eli Deinla: oh crap sorry. i'll remember the `@` next time :simple_smile:
+> @dayvough:  I’ll be visiting SF this December for a month and I wanted to learn from and meet startups in the area. What’re the best ways to do so? It would be great to see what startups are doing right there and find a way to bring those learnings back here and with our startup, shirt.ly
 
-[2:02 PM] David Marquez: @nikkobautista: I’ll be visiting SF this December for a month and I wanted to learn from and meet startups in the area. What’re the best ways to do so? It would be great to see what startups are doing right there and find a way to bring those learnings back here and with our startup, shirt.ly
+A: I suggest that you sign up for an account at meetups.com, and join and network there. Networking is such a huge deal here - it can really make or break your startup. There are a ton of startup meetups, as well as tech meetups that you guys should definitely join.
 
-[2:02 PM]  The Slack PostBOT: Publish to The phackers Post? Yes, add this link →
+---
 
-[2:04 PM] gregmoreno: joined #ama
+## Looking down on PHP
 
-[2:04 PM] nikkobautista:
-```@dayvough:  I’ll be visiting SF this December for a month and I wanted to learn from and meet startups in the area. What’re the best ways to do so? It would be great to see what startups are doing right there and find a way to bring those learnings back here and with our startup, shirt.ly
-A: I suggest that you sign up for an account at meetups.com, and join and network there. Networking is such a huge deal here - it can really make or break your startup. There are a ton of startup meetups, as well as tech meetups that you guys should definitely join.```
+> @johnkevinmbasco:  what can you say to people who look down to developers using PHP?
 
-[2:04 PM]  The Slack PostBOT: Publish to The phackers Post? Yes, add this link →
+A: Honestly, I try to just ignore all of the negative things people say about PHP and PHP engineers. The way I see it, in the end it doesn't really matter. The language you use is just a means to an end - there will always be people who are against it and for it. To people who look down on PHP developers, I would say that they need to take a good hard look at the new advancements in the PHP world. They might be in for a surprise. If they still maintain their view, then it’s really not my problem that their close-minded about it. If they truly have an open-mind about it, then I believe that there’s enough compelling evidence to convince them otherwise.
 
-[2:49 PM] Michael Valladolid: joined #ama
+---
 
-[2:59 PM] John Kevin Basco: @nikkobautista: what can you say to people who look down to developers using PHP?
+## Vim on Emacs
 
-[2:59 PM] John Kevin Basco: *grabs popcorn* :smile:
+> @ejelome: vim or emacs?
 
-[2:59 PM] Jelome: :popcorn:
+A: vim, only because I don’t know how to use emacs, haha
 
-[2:59 PM] Jelome: ^ exactly! hahaha
+---
 
-[2:59 PM] nikkobautista: hahaha
+## Best PHP framework
 
-[2:59 PM] nikkobautista: pwede ba pass?
+> @rme784:  best PHP Framework used so far? - intent not to spark PHP framework war
 
-[3:00 PM] nikkobautista: give me a minute to compose
+A: Laravel for smaller side projects, Symfony for bigger ones. I tend to go for Laravel most of the time cause it’s just easier to setup. For example though, if I were to start a SaaS company that uses PHP, I would definitely go for Symfony cause of the stability it provides. Laravel is just too young for me at the moment.
 
-[3:00 PM] John Kevin Basco: haha, sure, take your time :smile:
+---
 
-[3:01 PM] aldren terante: @johnkevinmbasco: hahahaha
+## Projects in Laravel
 
-[3:02 PM] joe palala: @nikkobautista: i’d ask to rephrase. what do you mean by “look down"
+> @rme784: follow-up do you have smaller projects na in production in Laravel
 
-[3:03 PM] nikkobautista: well, i do understand that there’s a stigma
+A: I have http://taghuddle.com that I have running on 5.1 right now. Mostly I work on libraries so nothing I can really show online.
 
-[3:03 PM] John Kevin Basco: I'm pretty sure he knows what I mean :wink:
+---
 
-[3:03 PM] joe palala: i mean
+## Artist or sniper
 
-[3:03 PM] joe palala: something like this - php guys don’t know how to code
+> @rme784: when you’re writing code, what mindset do you consider yourself in? artist, engineer, sniper, hunter, race car driver, or something else?
 
-[3:03 PM] joe palala: or like - php tend to copy paste stuff from google
+A: I’m guess I would go with the mindset of a perfectionist. I wish that I didn’t though - there’s a lot of things I’ve abandoned due to that.
 
-[3:04 PM] joe palala: there are many ways to look down on someone (coming from an expert look-downer (myself, joke lang!)
+---
 
-[3:04 PM] Jelome: _… more popcorn please …_ :popcorn: :popcorn: :popcorn:
+## Followup to Laravel
 
-[3:04 PM] joe palala: Here’s a better question
-
-[3:05 PM] Jelome: Let’s reverse the question,
-
-@nikkobautista: What do you think of PHP guys looking down on non-PHP devs?
-
-[3:06 PM] nikkobautista: haha
-
-[3:06 PM] Jelome: well, to balance things out
-
-[3:06 PM] joe palala: i think guys this is the reason stackoverflow doesn’t like questions like that
-
-[3:06 PM] joe palala: because it’s gonna spark a big fire
-
-[3:06 PM] nikkobautista: give me a few minutes though, i’ll answer the original Q
-
-[3:06 PM] nikkobautista: kailangan PC
-
-[3:06 PM] nikkobautista: hahahah
-
-[3:06 PM] Jelome: honestly, I was look down by PHP devs because I was studying Python during my break time to do web development :stuck_out_tongue:
-
-[3:06 PM] John Kevin Basco: hahaha!
-
-[3:07 PM] Jelome: so what do you think of such guys :simple_smile:
-
-[3:07 PM] Jelome: (si @johnkevinmbasco kasi eh)
-
-[3:07 PM] Jelome: :popcorn: :popcorn2:
-
-[3:07 PM] Miguel Paraz: @jpalabs: that's why there's #quora hahaha
-
-[3:08 PM] Jelome: follow-up question:
-
-@nikkobautista: vim or emacs?
-
-[3:08 PM] Jelome: :troll:
-
-[3:09 PM] Jelome: (just kidding, you can pass on this one)
-
-[3:21 PM] nikkobautista:
-```@johnkevinmbasco:  what can you say to people who look down to developers using PHP?
-
-A: Honestly, I try to just ignore all of the negative things people say about PHP and PHP engineers. The way I see it, in the end it doesn't really matter. The language you use is just a means to an end - there will always be people who are against it and for it. To people who look down on PHP developers, I would say that they need to take a good hard look at the new advancements in the PHP world. They might be in for a surprise. If they still maintain their view, then it’s really not my problem that their close-minded about it. If they truly have an open-mind about it, then I believe that there’s enough compelling evidence to convince them otherwise.```
-
-[3:21 PM] nikkobautista:
-```@ejelome: vim or emacs?
-A: vim, only because I don’t know how to use emacs, haha```
-
-[3:24 PM] Jelome: :smile:
-
-[3:26 PM] joe palala: ^_^
-
-[3:26 PM] Raymund Enso: @nikkobautista: very safe answer. we need to see how PHP 7 battles other web scripts
-
-[3:27 PM] Jelome: I would guess on the look down on PHP devs, the reverse is also true: `:%s/PHP/non-PHP/g` :simple_smile:
-
-[3:27 PM] nikkobautista: I think the main thing that PHP has both going for it and going against it is it’s shared nothing concurrency
-
-[3:28 PM] nikkobautista: though i guess we have ways around that
-
-[3:28 PM] Raymund Enso: @nikkobautista: best PHP Framework used so far? - intent not to spark PHP framework war
-
-[3:29 PM] nikkobautista: @ejelome: yeah for sure - we have a very small community, we should just try to live and let live. haha
-
-[3:29 PM] Jelome: right! :smile:
-
-[3:31 PM] nikkobautista:
-```@rme784:  best PHP Framework used so far? - intent not to spark PHP framework war
-A: Laravel for smaller side projects, Symfony for bigger ones. I tend to go for Laravel most of the time cause it’s just easier to setup. For example though, if I were to start a SaaS company that uses PHP, I would definitely go for Symfony cause of the stability it provides. Laravel is just too young for me at the moment.```
-
-[3:34 PM] Raymund Enso: @nikkobautista: follow-up do you have smaller projects na in production in Laravel
-
-[3:35 PM] Evan Dale Arrow Man: @nikkobautista: when you’re writing code, what mindset do you consider yourself in? artist, engineer, sniper, hunter, race car driver, or something else?
-
-[3:36 PM] John Kevin Basco: @nikkobautista:  Haven't really tried Symfony but I kinda agree with "Laravel is just too young for me at the moment". Even though its already on version 5, there aren't a lot of packages available because it's a new codebase on every major version.
-
-[3:38 PM] nikkobautista: alright guys, 10 minutes i have to go to bed haha
-
-[3:38 PM] nikkobautista: but keep asking i’ll answer them tomorrow when i wake up
-
-[3:38 PM] nikkobautista: will answer the last few q’s here in a bit
-
-[3:42 PM] nikkobautista: haha, sa antok ko ay na-push ko yung master ng ibang repo to another repo
-
-[3:42 PM] nikkobautista: muntik na yun
-
-[3:42 PM] nikkobautista: haha
-
-[3:43 PM] John Kevin Basco: hahahaha!
-
-[3:43 PM] John Kevin Basco: itulog mo n yan :stuck_out_tongue:
-
-[3:43 PM] nikkobautista:
-```@rme784: follow-up do you have smaller projects na in production in Laravel
-A: I have http://taghuddle.com that I have running on 5.1 right now. Mostly I work on libraries so nothing I can really show online.```
-
-[3:43 PM]  The Slack PostBOT: Publish to The phackers Post? Yes, add this link →
-
-[3:44 PM] Jelome: @johnkevinmbasco, ang laki ng naconsume nung PHP na tanong mo :stuck_out_tongue:
-
-[3:44 PM] John Kevin Basco: sorry :stuck_out_tongue:
-
-[3:44 PM] Jelome: matakaw sa disk space
-
-[3:45 PM] Jelome: pero well, +1 sa matulog na siya :smile:
-
-[3:47 PM] John Kevin Basco: oo. before pa sya mag `git push -f origin master` to another repo
-
-[3:49 PM] nikkobautista:
-```@rme784: when you’re writing code, what mindset do you consider yourself in? artist, engineer, sniper, hunter, race car driver, or something else?
-A: I’m guess I would go with the mindset of a perfectionist. I wish that I didn’t though - there’s a lot of things I’ve abandoned due to that.```
-:+1:2  
-
-[3:50 PM] John Kevin Basco: what kind of perfectionist? Example: "webscale all the things!" :smile:
-
-[3:50 PM] nikkobautista: @johnkevinmbasco: Haven't really tried Symfony but I kinda agree with "Laravel is just too young for me at the moment". Even though its already on version 5, there aren't a lot of packages available because it's a new codebase on every major version.
+Haven't really tried Symfony but I kinda agree with "Laravel is just too young for me at the moment". Even though its already on version 5, there aren't a lot of packages available because it's a new codebase on every major version.
 
 Yeah I agree. The jump from 4.2 to 5.0/5.1 was a harrowing one. A lot of changes, though I feel they’re for the better. I think once Laravel has settled into it’s “personality” we’ll see less of these changes. Right now it’s going for the “command bus” type app, so we’ll see.
-
-[3:50 PM] nikkobautista: no, but like “100% code coverage” dapat
-
-[3:50 PM] nikkobautista: hahaha
-
-[3:50 PM] John Kevin Basco: haha aruy
-
-[3:50 PM] nikkobautista: sometimes I’ll spend hours just refactoring cause I want to get it “right"
-
-[3:53 PM] nikkobautista: sige guys, keep the Q’s coming, I’ll answer them tomorrow night
-
-[3:53 PM] John Kevin Basco: yeah, that's why IMHO Laravel is not that good for BIG projects that will live for yearssss, well at least in the past where it's just on version 3 or less. Unless you want to spend lots of hours just to upgrade your app.  But I think lots have changed right now, maybe Taylor won't rewrite it now for every major version upgrade. (edited)
-
-[3:53 PM] Jelome: :thumbsup:
-
-[3:53 PM] John Kevin Basco: anyway, thanks for answering our questions, good night! :simple_smile:
-
-[4:07 PM] Raymund Enso: thanks @nikkobautista for your insight regarding PHP development
-
-[4:25 PM] kahlil: joined #ama
-
-[4:43 PM] Andre Marcelo-Tanner: @nikkobautista: Whats the LinkedIn culture like? describe it for us
-
-[5:20 PM] Andre Marcelo-Tanner: @nikkobautista: aside from PHP, do you know other languages well?
-
-[6:50 PM] Mark Chavez: @nikkobautista: what is your average wpm? :simple_smile:
-
-[7:14 PM] omar.lozada: joined #ama
-
-[9:23 PM] John Jullies Bakeshop: aw late na late na ko. XD btw share ko lang to para sa mga naaapektuhan pa rin ng biases sa languages
->"We are terrible at seeking evidence that challenges our own beliefs, but other people do us this favor, just us we are good at finding errors in other people's beliefs." - _The Righteous Mind
