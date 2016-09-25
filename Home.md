@@ -33,7 +33,7 @@ How to join the Phackers slack group :
 * [ ] @terenceponce : https://gist.github.com/keikun17/9b739ee6540d74cca26e2b39a477130a
 * [ ] @ramontayag : https://gist.github.com/keikun17/809fbcd80e2a6e80ae873d65da5b7a4d
 * [ ] @jayfajardo : https://gist.github.com/keikun17/4a2122977c5826e4c1271061b3115922
-* [ ] @headgeekette : https://gist.github.com/keikun17/6a7df5f1e722c523236b9c789a00bca6
+* [x] @headgeekette : https://gist.github.com/keikun17/6a7df5f1e722c523236b9c789a00bca6
 * [ ] @acesubido  : https://gist.github.com/keikun17/e86409e67633021ce6a9055fa111eb88
 * [x] @nikkobautista : https://gist.github.com/keikun17/5092571848485df2b103
 * [ ] @russellraed : https://gist.github.com/charonuguid/8ea873bdff3d079606078e42209b2684
