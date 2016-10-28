@@ -19,3 +19,7 @@ List of common questions on careeradvice: (We can't determine the frequency due 
  > Educate yourself, get a Masters.  - @brianbaquiran
 
  > Create a project that applies career Y , show it off during interviews... Be humble and be ready to start over at the bottom -  @jpalala
+
+Links on productivity:
+
+[Pomodoro Technique](http://pomodorotechnique.com/get-started/) as mentioned by Charo
