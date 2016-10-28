@@ -1,7 +1,7 @@
 
 Note: Take the following advice at your own risk. Wiki Page is administered by @jpalala
 
-List of common questions on careeradvice: (We can't determine the frequency due to the nature of slack, but I would suppose these are the top: 
+List of common questions on careeradvice: (We can't determine the frequency due to the nature of slack, but I would suppose the community would agree they see these every now and then): 
 
 1. How to ask for a raise?
 
