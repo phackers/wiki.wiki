@@ -5,6 +5,7 @@
 
 ## Format for answering questions
 `(http://url_of_the_question_asked) Your answer.`
+Or if you're using the desktop or browser app, hit the `share message` option on the question then reply.
 
 ## Rules
 * **BE NICE!**
