@@ -62,10 +62,11 @@ Since we're not meeting face to face, observe politeness and proper choice of wo
 
 # Tips for Job Seekers
 - Be clear about what kind of developer you are, and the type of work you are looking for. 
-- If you are looking to shift from one field to another, be prepared to show you have been preparing for it. For example, if you are a front-end web developer mainly using HTML/CSS/jQuery at work, but want to shift to back-end development, have some projects using the tools of back-end developers like PHP, Python, RoR, Node.js etc.
 - Demonstrate your value. Employers want to know what you can do for them, and how you can contribute to their company. 
 - Show your work! Link to any projects you have worked on. Be honest about what your contribution was. 
 - Provide a link to your online resume, CV, or LinkedIn. Make sure your LinkedIn is up-to-date.
 - Be prepared with a resume or CV in Word or PDF, even if you have an online resume or LinkedIn. Documents still get passed around in email and printed, and a PDF prints better than a web page.
+- If you are looking to shift from one field to another, be prepared to show you have been preparing for it. For example, if you are a front-end web developer mainly using HTML/CSS/jQuery at work, but want to shift to back-end development, have some projects using the tools of back-end developers like PHP, Python, RoR, Node.js etc.
 - First impressions count! Be mindful of your grammar, spelling and punctuation. We have foreign employers and recruiters lurking on the *#jobs* channel, so demonstrating professionalism and the ability to communicate clearly is important.
 - Manage your reputation. How you conduct yourself on other channels could impact how they perceive you as a job candidate.
+- Make it clear how best to get in touch with you. Provide your contact details (email, phone number) in your resume or portfolio, and the best times to reach you via phone. 
