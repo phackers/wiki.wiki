@@ -83,3 +83,7 @@ Instead, do this:
 > You can see what I've been working on recently on my [GitHub](https://github.com/phackers), and my personal website here: http://jimmyjobseeker.io, which also has my portfolio of awesome web apps.  
 > My [LinkedIn](https://linkedin.com) is up-to-date, so please feel free connect and get in touch with me there or send me a PM here and I'll reply ASAP.  
 > Thanks!
+
+# Side discussions about the Job Post (not the Job)
+
+While the job posts would likely make for some interesting discussion (including specifics about the post terms itself, not just the specifics of the job,) it is encouraged to take such discussion off the channel, to ease perusal of job posts.  Other channels like `#careeradvice` or `#startups`, as well as related tech-specific channels, may be more appropriate.  Alternatively, one can also make a [thread](https://get.slack.help/hc/en-us/articles/115000769927-Message-threads) from the post meriting additional discussion.
