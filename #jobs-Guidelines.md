@@ -29,6 +29,9 @@ We don't need lengthy documents since this is a chatroom, but a bullet point of 
 - Contact details
 	- Give your contact details: where to reach you and/or when
 
+- Try to keep your images small
+	- If you need to post something that big, host it on Google drive or some other place and mention the link here.
+
 ## Guide for expressing interest
 
 Since we're not meeting face to face, observe politeness and proper choice of words.
@@ -59,9 +62,6 @@ Since we're not meeting face to face, observe politeness and proper choice of wo
 
 - For both job seeker and job poster:
 	- Close the discussion with polite thanks.  Time is Gold!
-
-- Try to keep your images small. 
-        - If you need to post something that big, host it on Google drive or some other place and mention the link here.
 
 # Tips for Job Seekers
 - Be clear about what kind of developer you are, and the type of work you are looking for. 
