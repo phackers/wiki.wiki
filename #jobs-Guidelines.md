@@ -60,6 +60,9 @@ Since we're not meeting face to face, observe politeness and proper choice of wo
 - For both job seeker and job poster:
 	- Close the discussion with polite thanks.  Time is Gold!
 
+- Try to keep your images small. 
+        - If you need to post something that big, host it on Google drive or some other place and mention the link here.
+
 # Tips for Job Seekers
 - Be clear about what kind of developer you are, and the type of work you are looking for. 
 - Demonstrate your value. Employers want to know what you can do for them, and how you can contribute to their company. 
