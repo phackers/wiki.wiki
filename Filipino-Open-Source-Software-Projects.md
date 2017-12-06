@@ -56,4 +56,4 @@ Here are some notable Filipino Open Source software Projects. Please add your ow
 ## Wordpress
 > add here
 ## Vim
-> add here
+- [Makery.vim](https://github.com/igemnace/vim-makery) - A Vim plugin for managing your makeprgs.
