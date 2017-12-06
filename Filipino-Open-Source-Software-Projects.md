@@ -10,10 +10,10 @@ Here are some notable Filipino Open Source software Projects. Please add your ow
 - [Wordpress](#wordpress)
 - [Vim](#vim)
 
-### CSS
+## CSS
 * https://github.com/rstacruz/rscss - Reasonable System for CSS Stylesheet Structure http://rscss.io
 
-### Javascript
+## Javascript
 
 - [Angular](#angular)
 - [AngularJs](#angularjs)
@@ -46,10 +46,15 @@ Here are some notable Filipino Open Source software Projects. Please add your ow
 - [nprogress](https://github.com/rstacruz/nprogress) - For slim progress bars like on YouTube, Medium, etc. [Demo](http://ricostacruz.com/nprogress)
 - [ES6 Starter](https://github.com/jofftiquez/es6-starter) - ES6 starter project, with webpack and rollup.
 
-### PHP
-### Ruby
-### Python
+## PHP
+> add here
+## Ruby
+> add here
+## Python
+> add here
 
 # Plugins and Extensions
-### Wordpress
-### Vim
+## Wordpress
+> add here
+## Vim
+> add here
