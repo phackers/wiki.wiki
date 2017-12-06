@@ -6,7 +6,6 @@ Here are some notable Filipino Open Source software Projects. Please add your ow
 - [PHP](#php)
 - [Ruby](#ruby)
 - [Python](#Python)
-- [**Plugins and Extensions**](plugin-and-extensions)
 - [Wordpress](#wordpress)
 - [Vim](#vim)
 
