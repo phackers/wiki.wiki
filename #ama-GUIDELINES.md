@@ -9,6 +9,7 @@ Follow-up questions should not be part of the thread. It should be asked as a ne
 ~`(http://url_of_the_question_asked) Your answer.`~
 
 ~Or if you're using the desktop or browser app, hit the `share message` option on the question then reply.~
+
 Please use slack's `thread` feature when answering questions.
 
 ## Rules
