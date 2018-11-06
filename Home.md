@@ -39,6 +39,7 @@ How to join the Phackers slack group:
 * [ ] @russellraed : https://gist.github.com/charonuguid/8ea873bdff3d079606078e42209b2684
 * [ ] @alistair : https://gist.github.com/didoarellano/f8d6d439991b44a0bfbdb7cf1ff1820a
 * [ ] @corroded : https://gist.github.com/didoarellano/0578b5b8067746c941edca0c7f6a7d22
+* [ ] @deanberris (2015.11.27) : https://gist.github.com/keikun17/af15082da2a179480c32
 * [ ] @rjdavid (2016.9.30) : https://gist.github.com/keikun17/006c002c49211dab66a8bf9d981adcc1
 * [x] @bitsantos (2016.10.07) : https://gist.github.com/charonuguid/69dce58b0e018848247108009c9b25f9
 * [ ] @reina (2016.10.14) : https://gist.github.com/charonuguid/1e34e17644eac3a1e756c3f56eb76c02
