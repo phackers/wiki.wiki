@@ -32,6 +32,8 @@ We don't need lengthy documents since this is a chatroom, but a bullet point of 
 - Try to keep your images small
 	- If you need to post something that big, host it on Google drive or some other place and mention the link here.
 
+Some more highlights on how to craft job posts can be found here: https://www.tokyodev.com/2015/08/28/writing-developer-job-posting/
+
 ## Guide for expressing interest
 
 Since we're not meeting face to face, observe politeness and proper choice of words.
