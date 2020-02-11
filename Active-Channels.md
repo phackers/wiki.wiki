@@ -80,7 +80,7 @@ As of 2020-02-11, these channels are active (in no particular order):
   * `#health` 
   * `#science`
   * `#personalfinance` - for money matters
-  * `#notrelationshipadvice` - mature topics, but images/previews must be safe for work
+  * `#notrelationshipadvice` - "mature" (read: risqué) topics, but images/previews must be safe for work. `#relationshipadvice` is kinda inactive so the joke doesn't work.
   * `#politics`
   * `#rant` 
     * `#cheery` - opposite of `#rant`
